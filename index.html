@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <!-- ^ google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+    <!-- ^ google fonts -->
+
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/media.css">
+    
+
+</head>
+<body class="bg-dark-blue">
+<section class="login">
+    <div class="container p-5">
+        <form>
+        <div class="smart-login d-flex justify-content-center align-items-center flex-column p-5 gap-3 w-75 mx-auto shadow-xl">
+<h1 class="text-dark-blue fw-semibold">Smart Login System</h1>
+<input type="email" class="form-control log-in-email"  placeholder="Enter your email" name="userEmail">
+<input type="password" class="form-control log-in-password" placeholder="Enter your password" name="userPassword">
+<p  class="alert login-alert-failed w-100 text-center text-danger d-none"></p>
+<p  class="alert login-alert w-100 text-center text-success d-none"></p>
+  <button type="button" class=" btn btn-outline-info w-100 mt-3 login-btn ">Login</button>
+  <p class="text-white">Don’t have an account? <span class="sign-up-button">Sign Up</span></p>
+  
+</form>
+</div>
+    </div>
+</section>
+
+<section class="signup d-none">
+    <div class="container p-5">
+        <form>
+        <div class="smart-signup d-flex justify-content-center align-items-center flex-column p-5 gap-3 w-75 mx-auto shadow-xl">
+<h1 class="text-dark-blue fw-semibold">Smart Login System</h1>
+<input type="text" class="form-control sign-up-name" placeholder="Enter your Name" name="userName">
+<!-- <p class="alret-name-msg alert alert-danger"></p> -->
+<input type="email" class="form-control sign-up-email" placeholder="Enter your email" name="userEmail">
+<input type="password" class="form-control sign-up-password" placeholder="Enter your password" name="userPassword">
+<p id="success" class="alert  w-100 text-center text-success d-none">success</p>
+<p id="existEmail" class="alert email-alert w-100 text-center text-danger d-none">email already exist</p>
+<button type="button" class="btn btn-outline-info w-100 mt-3 signup-btn">sign up</button>
+  <p class="text-white">You have an account? <span class="sign-in-button">Signin</span></p>
+        </div>
+</form>
+</div>
+</section>
+
+<section class="inputs">
+
+</section>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+
+</body>
+</html>
